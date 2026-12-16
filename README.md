@@ -1,6 +1,6 @@
 # b3rr.github.io
 
-Personal resume of **Oleg Goncharov** — .NET Developer with 10+ years of experience in enterprise integrations, microservices and backend development.
+Personal resume of **Oleg Goncharov** — .NET Developer with 13+ years of experience in enterprise integrations, microservices and backend development.
 
 - **English (default):** <https://b3rr.github.io/>
 - **Русский:** <https://b3rr.github.io/ru/>
