@@ -50,6 +50,11 @@ Then open:
 - <http://localhost:8000/>
 - <http://localhost:8000/ru/>
 
+## Contact
+
+- Telegram: [@oleg_goncharov](https://t.me/oleg_goncharov)
+- GitHub: [@B3RR](https://github.com/B3RR)
+
 ## PDF versions
 
 The PDFs are generated from the same pages using the print stylesheet, so content and section order stay aligned with the web version. Both are linked from their respective language pages.
