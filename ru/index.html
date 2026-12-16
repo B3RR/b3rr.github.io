@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Олег Гончаров — .NET Developer | Резюме</title>
+    <meta name="description" content="Резюме Олега Гончарова, .NET Developer с 10+ годами опыта: микросервисы, интеграции ЭДО и ERP, C#/.NET, PostgreSQL, RabbitMQ, Docker, Kubernetes.">
+    <meta name="author" content="Олег Гончаров">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f1eee6">
+    <link rel="canonical" href="https://b3rr.github.io/ru/">
+    <link rel="alternate" hreflang="en" href="https://b3rr.github.io/">
+    <link rel="alternate" hreflang="ru" href="https://b3rr.github.io/ru/">
+    <link rel="alternate" hreflang="x-default" href="https://b3rr.github.io/">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Олег Гончаров — .NET Developer">
+    <meta property="og:title" content="Олег Гончаров — .NET Developer">
+    <meta property="og:description" content="10+ лет в разработке. Интеграции ЭДО и ERP, микросервисы на .NET, PostgreSQL, RabbitMQ, Docker и Kubernetes.">
+    <meta property="og:url" content="https://b3rr.github.io/ru/">
+    <meta property="og:image" content="https://b3rr.github.io/assets/avatar.jpg">
+    <meta property="og:image:alt" content="Олег Гончаров">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:image" content="https://b3rr.github.io/assets/avatar.jpg">
+
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../styles.css">
+
+    <script>
+      (() => {
+        document.documentElement.classList.remove("no-js");
+        try {
+          const theme = localStorage.getItem("b3rr-theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch (error) {
+          /* localStorage может быть недоступен — светлая тема по умолчанию */
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Олег Гончаров",
+        "alternateName": "B3RR",
+        "jobTitle": ".NET Developer",
+        "url": "https://b3rr.github.io/ru/",
+        "image": "https://b3rr.github.io/assets/avatar.jpg",
+        "sameAs": ["https://github.com/B3RR"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Санкт-Петербург",
+          "addressCountry": "RU"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "СИБУР, Группа компаний"
+        },
+        "knowsAbout": [
+          "C#",
+          ".NET",
+          "ASP.NET Core",
+          "PostgreSQL",
+          "Entity Framework Core",
+          "RabbitMQ",
+          "MassTransit",
+          "Docker",
+          "Kubernetes",
+          "Электронный документооборот",
+          "SAP",
+          "1С"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav shell" aria-label="Разделы резюме">
+        <a class="brand" href="#top" aria-label="Олег Гончаров — в начало страницы">
+          <span class="brand-mark" aria-hidden="true">B3</span>
+          <span class="brand-name">Олег Гончаров</span>
+        </a>
+
+        <div class="nav-links">
+          <a class="nav-link" href="#profile">Профиль</a>
+          <a class="nav-link" href="#skills">Стек</a>
+          <a class="nav-link" href="#experience">Опыт</a>
+          <a class="nav-link" href="#learning">Обучение</a>
+          <a class="nav-link" href="#contact">Контакты</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Язык сайта">
+            <a class="lang-link" href="../" hreflang="en" lang="en">EN</a>
+            <a class="lang-link is-current" href="./" hreflang="ru" lang="ru" aria-current="page">RU</a>
+          </div>
+
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Включить тёмную тему" title="Переключить тему">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+            </svg>
+          </button>
+
+          <a class="button button-small header-pdf" href="../assets/oleg-goncharov-cv-ru.pdf" download aria-label="Скачать резюме в PDF">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <path d="m7 10 5 5 5-5M12 15V3"/>
+            </svg>
+            <span>PDF</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Санкт-Петербург / .NET Developer
+            </p>
+
+            <h1 class="hero-title" id="hero-title">
+              <span class="hero-title-line">Олег</span>
+              <span class="hero-title-line">Гончаров<i>.</i></span>
+            </h1>
+
+            <p class="hero-lead">
+              Разрабатываю интеграционные сервисы и микросервисы на .NET для корпоративного ЭДО и ERP-ландшафта.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#experience">
+                Смотреть опыт
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+              </a>
+              <a class="button button-ghost" href="https://github.com/B3RR" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+
+            <dl class="hero-stats" aria-label="Ключевые факты">
+              <div>
+                <dt>10+</dt>
+                <dd>лет в разработке</dd>
+              </div>
+              <div>
+                <dt>5+</dt>
+                <dd>лет в СИБУР</dd>
+              </div>
+              <div>
+                <dt>24/7</dt>
+                <dd>доступность WCF-сервиса</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-side">
+            <div class="portrait-wrap">
+              <div class="portrait-frame" aria-hidden="true"></div>
+              <figure class="portrait">
+                <img src="../assets/avatar.jpg" alt="Олег Гончаров" width="460" height="460" fetchpriority="high">
+                <figcaption>
+                  <span>B3RR / Oleg Goncharov</span>
+                  <span>Enterprise .NET</span>
+                </figcaption>
+              </figure>
+              <div class="portrait-badge" aria-hidden="true">
+                <strong>C#</strong>
+                <span>.NET</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="profile" aria-labelledby="profile-title">
+        <div class="section-grid shell">
+          <header class="section-head">
+            <p class="section-num">01</p>
+            <h2 id="profile-title">Профиль</h2>
+            <p>Коротко о специализации и подходе к работе.</p>
+          </header>
+
+          <div class="section-body">
+            <div class="profile-layout">
+              <div class="profile-copy">
+                <p class="profile-lead">
+                  Соединяю корпоративные системы там, где важны надёжность, понятные контракты и предсказуемый обмен данными.
+                </p>
+                <p class="profile-text">
+                  Более 10 лет разрабатываю на .NET. Сейчас развиваю МПШ 2.0 — мультипровайдерную шину, которая связывает входящий и исходящий ЭДО (Диадок, СБИС) с ERP-системами ГК «СИБУР»: SAP, 1С и КИС. До этого работал с enterprise-продуктами Kofax, внутренними системами и DMS, интеграциями с 1С, Oktell и Microsoft Dynamics NAV. Сильная сторона — доводить решение от API и модели данных до эксплуатации: тесты, наблюдаемость, контейнеризация и релизный цикл.
+                </p>
+              </div>
+
+              <div class="focus-list" aria-label="Ключевые направления">
+                <article class="focus-item">
+                  <span class="focus-index" aria-hidden="true">01</span>
+                  <div>
+                    <h3>ЭДО ↔ ERP</h3>
+                    <p>Диадок, СБИС и Kofax в связке с SAP, 1С и КИС.</p>
+                  </div>
+                </article>
+                <article class="focus-item">
+                  <span class="focus-index" aria-hidden="true">02</span>
+                  <div>
+                    <h3>Микросервисы</h3>
+                    <p>C#/.NET, RabbitMQ, MediatR, Docker и Kubernetes.</p>
+                  </div>
+                </article>
+                <article class="focus-item">
+                  <span class="focus-index" aria-hidden="true">03</span>
+                  <div>
+                    <h3>Production-контур</h3>
+                    <p>PostgreSQL, MongoDB, OpenSearch, Prometheus и тесты NUnit.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-grid shell">
+          <header class="section-head">
+            <p class="section-num">02</p>
+            <h2 id="skills-title">Стек</h2>
+            <p>Технологии, с которыми работал в enterprise-проектах и продакшене.</p>
+          </header>
+
+          <div class="section-body">
+            <div class="skills-grid">
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>
+                    </svg>
+                  </span>
+                  <h3>Backend и fullstack</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">C#</span>
+                  <span class="tag tag-core">.NET 6–11</span>
+                  <span class="tag">ASP.NET Core Web API</span>
+                  <span class="tag">ASP.NET MVC</span>
+                  <span class="tag">ASP.NET Web Forms</span>
+                  <span class="tag">WCF</span>
+                  <span class="tag">WPF</span>
+                  <span class="tag">WinForms</span>
+                  <span class="tag">Windows Service</span>
+                  <span class="tag">VB.NET</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">React</span>
+                  <span class="tag">Redux</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                      <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                    </svg>
+                  </span>
+                  <h3>Данные и хранилища</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">PostgreSQL</span>
+                  <span class="tag tag-core">EF Core</span>
+                  <span class="tag">EF Core code-first</span>
+                  <span class="tag">MS SQL Server</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">ADO.NET</span>
+                  <span class="tag">SQL optimization</span>
+                  <span class="tag">CLR triggers</span>
+                  <span class="tag">SSRS</span>
+                  <span class="tag">FastReport</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M10 13a5 5 0 0 0 7.1.1l2-2a5 5 0 0 0-7.1-7.1l-1.2 1.2"/>
+                      <path d="M14 11a5 5 0 0 0-7.1-.1l-2 2A5 5 0 0 0 12 20l1.2-1.2"/>
+                    </svg>
+                  </span>
+                  <h3>Интеграции</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">REST API</span>
+                  <span class="tag">Diadoc API</span>
+                  <span class="tag">СБИС</span>
+                  <span class="tag">Kofax Total Agility</span>
+                  <span class="tag">SAP / ABAP</span>
+                  <span class="tag">1С</span>
+                  <span class="tag">Oktell</span>
+                  <span class="tag">Dynamics NAV / CRM</span>
+                  <span class="tag">DMS</span>
+                  <span class="tag">Avaya POM</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="m12 2 9 5-9 5-9-5 9-5Z"/>
+                      <path d="m3 12 9 5 9-5M3 17l9 5 9-5"/>
+                    </svg>
+                  </span>
+                  <h3>Инфраструктура и DevOps</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">Docker</span>
+                  <span class="tag tag-core">Kubernetes</span>
+                  <span class="tag">GitLab CI/CD</span>
+                  <span class="tag">ELK / OpenSearch</span>
+                  <span class="tag">Prometheus</span>
+                  <span class="tag">Keycloak</span>
+                  <span class="tag">VMware</span>
+                  <span class="tag">WiX Toolset</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <h3>Архитектура и качество</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">Микросервисы</span>
+                  <span class="tag tag-core">RabbitMQ / MassTransit</span>
+                  <span class="tag">MediatR</span>
+                  <span class="tag">NUnit</span>
+                  <span class="tag">Highload</span>
+                  <span class="tag">Scrum</span>
+                  <span class="tag">ТЗ и документация</span>
+                  <span class="tag">Менторство</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="m12 3-1.9 5.1L5 10l5.1 1.9L12 17l1.9-5.1L19 10l-5.1-1.9L12 3Z"/>
+                      <path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>
+                    </svg>
+                  </span>
+                  <h3>Инструменты и AI</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag">Git</span>
+                  <span class="tag">TFS</span>
+                  <span class="tag">Bitbucket</span>
+                  <span class="tag">Jira</span>
+                  <span class="tag">OTRS</span>
+                  <span class="tag">Confluence / Wiki</span>
+                  <span class="tag tag-core">Claude</span>
+                  <span class="tag tag-core">DeepSeek API</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-grid shell">
+          <header class="section-head">
+            <p class="section-num">03</p>
+            <h2 id="experience-title">Опыт</h2>
+            <p>Основные роли, проекты и зона ответственности.</p>
+          </header>
+
+          <div class="section-body">
+            <div class="timeline">
+              <article class="job job-current">
+                <div class="job-top">
+                  <div>
+                    <div class="job-overline">
+                      <span class="job-badge">Сейчас</span>
+                      <span class="job-period">02.2021 — настоящее время</span>
+                    </div>
+                    <h3>.NET Developer</h3>
+                    <p class="job-company">СИБУР, Группа компаний</p>
+                  </div>
+                  <span class="job-duration">5+ лет</span>
+                </div>
+
+                <p class="job-project">
+                  <span class="project-label">Проект</span>
+                  <strong>МПШ 2.0 — мультипровайдерная шина</strong>
+                </p>
+                <p class="job-summary">
+                  Интеграция входящего и исходящего электронного документооборота между операторами ЭДО и ERP-системами ГК «СИБУР».
+                </p>
+
+                <ul class="job-list">
+                  <li>Разрабатываю микросервисы на C#/.NET 6–11: интеграционные сценарии, API и обработку данных ЭДО.</li>
+                  <li>Работаю над обменом документами между операторами ЭДО (Диадок, СБИС, Kofax) и системами SAP, 1С и КИС.</li>
+                  <li>Использую EF Core для PostgreSQL (code-first), MongoDB, RabbitMQ (MassTransit), MediatR, Keycloak, ELK/OpenSearch и Prometheus.</li>
+                  <li>Пишу unit-тесты на NUnit и работаю в контейнеризованном контуре: Docker, Kubernetes, GitLab CI/CD.</li>
+                  <li>Применяю Claude и DeepSeek API как инструменты AI-assisted разработки.</li>
+                </ul>
+
+                <div class="job-tags" aria-label="Ключевой стек">
+                  <span class="chip">C#</span>
+                  <span class="chip">.NET 6–11</span>
+                  <span class="chip">EF Core</span>
+                  <span class="chip">PostgreSQL</span>
+                  <span class="chip">RabbitMQ</span>
+                  <span class="chip">MassTransit</span>
+                  <span class="chip">MediatR</span>
+                  <span class="chip">MongoDB</span>
+                  <span class="chip">OpenSearch</span>
+                  <span class="chip">Prometheus</span>
+                  <span class="chip">NUnit</span>
+                  <span class="chip">Keycloak</span>
+                  <span class="chip">Docker</span>
+                  <span class="chip">Kubernetes</span>
+                  <span class="chip">GitLab CI/CD</span>
+                </div>
+              </article>
+
+              <article class="job">
+                <div class="job-top">
+                  <div>
+                    <div class="job-overline">
+                      <span class="job-period">09.2019 — 02.2021</span>
+                    </div>
+                    <h3>Sr. Software Engineer</h3>
+                    <p class="job-company">Kofax</p>
+                  </div>
+                  <span class="job-duration">1 год 6 месяцев</span>
+                </div>
+
+                <div class="project-block">
+                  <h4>Process Director by Kofax</h4>
+                  <ul class="job-list">
+                    <li>Разрабатывал SAP/ABAP-компоненты и плагин ReadSoft Invoices на VB.NET (COM).</li>
+                    <li>Создавал аналитику на базе Process Director / Kofax Insight с использованием C# и MS SQL.</li>
+                    <li>Работал с TFS.</li>
+                  </ul>
+                </div>
+
+                <div class="project-block">
+                  <h4>Kofax AP Agility</h4>
+                  <ul class="job-list">
+                    <li>Разрабатывал для BPM-платформы Kofax Total Agility.</li>
+                    <li>Готовил технические и бизнес-требования на английском, работал с коробочным решением.</li>
+                    <li>Использовал WiX Toolset и VMware; работал в международной команде на проекте для Альфа-Банка (Россия).</li>
+                  </ul>
+                </div>
+
+                <div class="job-tags" aria-label="Ключевой стек">
+                  <span class="chip">SAP / ABAP</span>
+                  <span class="chip">VB.NET</span>
+                  <span class="chip">COM</span>
+                  <span class="chip">C#</span>
+                  <span class="chip">MS SQL</span>
+                  <span class="chip">Kofax Total Agility</span>
+                  <span class="chip">Kofax Insight</span>
+                  <span class="chip">WiX Toolset</span>
+                  <span class="chip">VMware</span>
+                  <span class="chip">TFS</span>
+                </div>
+              </article>
+
+              <article class="job">
+                <div class="job-top">
+                  <div>
+                    <div class="job-overline">
+                      <span class="job-period">02.2017 — 09.2019</span>
+                    </div>
+                    <h3>Ведущий разработчик</h3>
+                    <p class="job-company">Веб-приложения, API и интеграции · распределённая Scrum-команда</p>
+                  </div>
+                  <span class="job-duration">2 года 8 месяцев</span>
+                </div>
+
+                <ul class="job-list job-list-spaced">
+                  <li>Разрабатывал веб-приложения и API на ASP.NET Core Web API, ASP.NET MVC и ASP.NET Web Forms.</li>
+                  <li>Реализовал WCF-сервис для интеграции телефонии Avaya POM с доступностью 24/7.</li>
+                  <li>Разрабатывал SPA на React/Redux, WPF-клиенты и отчётность SQL Server Reporting Services (SSRS).</li>
+                  <li>Оптимизировал SQL-запросы и работал с высоконагруженными системами.</li>
+                </ul>
+
+                <div class="job-tags" aria-label="Ключевой стек">
+                  <span class="chip">ASP.NET Core Web API</span>
+                  <span class="chip">ASP.NET MVC</span>
+                  <span class="chip">Web Forms</span>
+                  <span class="chip">WCF</span>
+                  <span class="chip">WPF</span>
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">React</span>
+                  <span class="chip">Redux</span>
+                  <span class="chip">MS SQL</span>
+                  <span class="chip">SSRS</span>
+                  <span class="chip">Avaya POM</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="early">
+              <div class="early-head">
+                <h3>Дополнительный опыт</h3>
+                <p>Внутренние системы, DMS и ранний enterprise-контур.</p>
+              </div>
+
+              <div class="early-grid">
+                <article class="early-card">
+                  <div class="early-meta">
+                    <span class="job-period">03.2014 — настоящее время</span>
+                    <h3>АО «ЕВРОСИБ-АВТО-УК»</h3>
+                    <p class="early-role">Внутренние .NET-системы, DMS и интеграции</p>
+                  </div>
+                  <div class="early-body">
+                    <ul class="job-list">
+                      <li>Разработал и внедрил собственное .NET-ПО для 60 пользователей: WinForms, Windows Service, ADO.NET.</li>
+                      <li>Оптимизировал SQL-запросы, использовал CLR-триггеры, FastReport и SSRS.</li>
+                      <li>Внедрял DMS: собирал требования, вёл горячую поддержку, обучал пользователей и писал документацию.</li>
+                      <li>Интегрировал DMS с 1С, Oktell и Microsoft Dynamics NAV; разрабатывал .NET-утилиты автоматизации.</li>
+                      <li>Работал с Jira, OTRS, Bitbucket, TFS и документацией в Confluence/Wiki.</li>
+                    </ul>
+                    <div class="job-tags" aria-label="Ключевой стек">
+                      <span class="chip">.NET</span>
+                      <span class="chip">WinForms</span>
+                      <span class="chip">Windows Service</span>
+                      <span class="chip">ADO.NET</span>
+                      <span class="chip">MS SQL</span>
+                      <span class="chip">DMS</span>
+                      <span class="chip">1С</span>
+                      <span class="chip">Oktell</span>
+                      <span class="chip">Dynamics NAV</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="early-card">
+                  <div class="early-meta">
+                    <span class="job-period">03.2013 — 02.2014</span>
+                    <h3>ЗАО «Евросиб Лахта»</h3>
+                    <p class="early-role">Разработчик</p>
+                  </div>
+                  <div class="early-body">
+                    <ul class="job-list">
+                      <li>Работал с MS SQL, Microsoft Dynamics NAV и Microsoft Dynamics CRM.</li>
+                      <li>Разрабатывал собственные и дорабатывал существующие .NET-приложения.</li>
+                      <li>Поддерживал ранее написанный проект на Java.</li>
+                    </ul>
+                    <div class="job-tags" aria-label="Ключевой стек">
+                      <span class="chip">MS SQL</span>
+                      <span class="chip">Dynamics NAV</span>
+                      <span class="chip">Dynamics CRM</span>
+                      <span class="chip">.NET</span>
+                      <span class="chip">Java</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="mentoring" id="learning" aria-labelledby="learning-title">
+      <div class="mentoring-grid shell">
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            04 / Обучение
+          </p>
+          <h2 id="learning-title">
+            Знания<br>
+            остаются<br>
+            <span>в команде.</span>
+          </h2>
+        </div>
+
+        <div class="mentoring-copy">
+          <p>
+            С 2014 года создаю курсы и читаю их студентам и сотрудникам. В программе — .NET Junior, .NET + JavaScript Fullstack и SAP/ABAP. Также пишу технические требования, инструкции и документацию для команд.
+          </p>
+
+          <ul class="course-list" aria-label="Курсы">
+            <li>
+              <span>.NET Junior</span>
+              <span class="course-meta">студенты</span>
+            </li>
+            <li>
+              <span>.NET + JavaScript Fullstack</span>
+              <span class="course-meta">сотрудники «ЕВРОСИБ-АВТО-УК»</span>
+            </li>
+            <li>
+              <span>SAP / ABAP</span>
+              <span class="course-meta">сотрудники Kofax</span>
+            </li>
+          </ul>
+
+          <div class="mentoring-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+            </svg>
+            <p>Технические и бизнес-требования на английском, инструкции, Confluence и Wiki.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-grid shell">
+        <div class="footer-intro">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            05 / Контакты
+          </p>
+          <h2>На связи<span>.</span></h2>
+          <p class="footer-location">Санкт-Петербург, Россия</p>
+        </div>
+
+        <div class="footer-links">
+          <a class="footer-link" href="https://github.com/B3RR" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small>GitHub</small>
+              <strong>@B3RR</strong>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </a>
+          <a class="footer-link" href="https://github.com/B3RR/b3rr.github.io" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small>Исходный код</small>
+              <strong>b3rr.github.io</strong>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </a>
+          <a class="footer-link" href="../assets/oleg-goncharov-cv-ru.pdf" download>
+            <span>
+              <small>Резюме</small>
+              <strong>Скачать PDF</strong>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <path d="m7 10 5 5 5-5M12 15V3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom shell">
+        <span>© 2026 Олег Гончаров</span>
+        <span>Обновлено в декабре 2026</span>
+      </div>
+    </footer>
+
+    <script src="../script.js" defer></script>
+  </body>
+</html>

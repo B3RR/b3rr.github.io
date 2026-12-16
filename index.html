@@ -1,10 +1,693 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="no-js">
   <head>
-    <meta charset="utf-8" />
-    <title>b3rr.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oleg Goncharov — .NET Developer | Resume</title>
+    <meta name="description" content="Oleg Goncharov's resume — .NET Developer with 10+ years of experience in microservices, EDI/ERP integrations, C#/.NET, PostgreSQL, RabbitMQ, Docker and Kubernetes.">
+    <meta name="author" content="Oleg Goncharov">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f1eee6">
+    <link rel="canonical" href="https://b3rr.github.io/">
+    <link rel="alternate" hreflang="en" href="https://b3rr.github.io/">
+    <link rel="alternate" hreflang="ru" href="https://b3rr.github.io/ru/">
+    <link rel="alternate" hreflang="x-default" href="https://b3rr.github.io/">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:site_name" content="Oleg Goncharov — .NET Developer">
+    <meta property="og:title" content="Oleg Goncharov — .NET Developer">
+    <meta property="og:description" content="10+ years in software development. EDI/ERP integrations, .NET microservices, PostgreSQL, RabbitMQ, Docker and Kubernetes.">
+    <meta property="og:url" content="https://b3rr.github.io/">
+    <meta property="og:image" content="https://b3rr.github.io/assets/avatar.jpg">
+    <meta property="og:image:alt" content="Oleg Goncharov">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:image" content="https://b3rr.github.io/assets/avatar.jpg">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+      (() => {
+        document.documentElement.classList.remove("no-js");
+        try {
+          const theme = localStorage.getItem("b3rr-theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch (error) {
+          /* localStorage may be unavailable — light theme by default */
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Oleg Goncharov",
+        "alternateName": "B3RR",
+        "jobTitle": ".NET Developer",
+        "url": "https://b3rr.github.io/",
+        "image": "https://b3rr.github.io/assets/avatar.jpg",
+        "sameAs": ["https://github.com/B3RR"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Saint Petersburg",
+          "addressCountry": "RU"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "SIBUR, Group of Companies"
+        },
+        "knowsAbout": [
+          "C#",
+          ".NET",
+          "ASP.NET Core",
+          "PostgreSQL",
+          "Entity Framework Core",
+          "RabbitMQ",
+          "MassTransit",
+          "Docker",
+          "Kubernetes",
+          "Electronic data interchange",
+          "SAP",
+          "1C"
+        ]
+      }
+    </script>
   </head>
+
   <body>
-    <div>Hello world!</div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav shell" aria-label="Resume sections">
+        <a class="brand" href="#top" aria-label="Oleg Goncharov — back to top">
+          <span class="brand-mark" aria-hidden="true">B3</span>
+          <span class="brand-name">Oleg Goncharov</span>
+        </a>
+
+        <div class="nav-links">
+          <a class="nav-link" href="#profile">Profile</a>
+          <a class="nav-link" href="#skills">Stack</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#learning">Learning</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Site language">
+            <a class="lang-link is-current" href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+            <a class="lang-link" href="ru/" hreflang="ru" lang="ru">RU</a>
+          </div>
+
+          <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Toggle theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+            </svg>
+          </button>
+
+          <a class="button button-small header-pdf" href="assets/oleg-goncharov-cv-en.pdf" download aria-label="Download resume as PDF">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <path d="m7 10 5 5 5-5M12 15V3"/>
+            </svg>
+            <span>PDF</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Saint Petersburg / .NET Developer
+            </p>
+
+            <h1 class="hero-title" id="hero-title">
+              <span class="hero-title-line">Oleg</span>
+              <span class="hero-title-line">Goncharov<i>.</i></span>
+            </h1>
+
+            <p class="hero-lead">
+              I build integration services and .NET microservices for enterprise EDI and ERP landscapes.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#experience">
+                View experience
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+              </a>
+              <a class="button button-ghost" href="https://github.com/B3RR" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+
+            <dl class="hero-stats" aria-label="Key facts">
+              <div>
+                <dt>10+</dt>
+                <dd>years in software development</dd>
+              </div>
+              <div>
+                <dt>5+</dt>
+                <dd>years at SIBUR</dd>
+              </div>
+              <div>
+                <dt>24/7</dt>
+                <dd>WCF service availability</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-side">
+            <div class="portrait-wrap">
+              <div class="portrait-frame" aria-hidden="true"></div>
+              <figure class="portrait">
+                <img src="assets/avatar.jpg" alt="Oleg Goncharov" width="460" height="460" fetchpriority="high">
+                <figcaption>
+                  <span>B3RR / Oleg Goncharov</span>
+                  <span>Enterprise .NET</span>
+                </figcaption>
+              </figure>
+              <div class="portrait-badge" aria-hidden="true">
+                <strong>C#</strong>
+                <span>.NET</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="profile" aria-labelledby="profile-title">
+        <div class="section-grid shell">
+          <header class="section-head">
+            <p class="section-num">01</p>
+            <h2 id="profile-title">Profile</h2>
+            <p>A concise view of my focus and how I work.</p>
+          </header>
+
+          <div class="section-body">
+            <div class="profile-layout">
+              <div class="profile-copy">
+                <p class="profile-lead">
+                  I connect enterprise systems where reliability, clear contracts and predictable data exchange matter.
+                </p>
+                <p class="profile-text">
+                  I have been developing on .NET for more than 10 years. I currently work on MPSH 2.0, a multi-provider bus that connects inbound and outbound EDI (Diadoc, SBIS) with the ERP systems of the SIBUR Group: SAP, 1C and KIS. Previously, I worked with Kofax enterprise products, internal systems and DMS, and integrations with 1C, Oktell and Microsoft Dynamics NAV. My strength is taking a solution from API and data model to production: tests, observability, containerisation and a reliable release cycle.
+                </p>
+              </div>
+
+              <div class="focus-list" aria-label="Key areas">
+                <article class="focus-item">
+                  <span class="focus-index" aria-hidden="true">01</span>
+                  <div>
+                    <h3>EDI ↔ ERP</h3>
+                    <p>Diadoc, SBIS and Kofax connected to SAP, 1C and KIS.</p>
+                  </div>
+                </article>
+                <article class="focus-item">
+                  <span class="focus-index" aria-hidden="true">02</span>
+                  <div>
+                    <h3>Microservices</h3>
+                    <p>C#/.NET, RabbitMQ, MediatR, Docker and Kubernetes.</p>
+                  </div>
+                </article>
+                <article class="focus-item">
+                  <span class="focus-index" aria-hidden="true">03</span>
+                  <div>
+                    <h3>Production</h3>
+                    <p>PostgreSQL, MongoDB, OpenSearch, Prometheus and NUnit tests.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-grid shell">
+          <header class="section-head">
+            <p class="section-num">02</p>
+            <h2 id="skills-title">Stack</h2>
+            <p>Technologies I have used in enterprise projects and production.</p>
+          </header>
+
+          <div class="section-body">
+            <div class="skills-grid">
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>
+                    </svg>
+                  </span>
+                  <h3>Backend and fullstack</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">C#</span>
+                  <span class="tag tag-core">.NET 6–11</span>
+                  <span class="tag">ASP.NET Core Web API</span>
+                  <span class="tag">ASP.NET MVC</span>
+                  <span class="tag">ASP.NET Web Forms</span>
+                  <span class="tag">WCF</span>
+                  <span class="tag">WPF</span>
+                  <span class="tag">WinForms</span>
+                  <span class="tag">Windows Service</span>
+                  <span class="tag">VB.NET</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">React</span>
+                  <span class="tag">Redux</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                      <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+                    </svg>
+                  </span>
+                  <h3>Data and storage</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">PostgreSQL</span>
+                  <span class="tag tag-core">EF Core</span>
+                  <span class="tag">EF Core code-first</span>
+                  <span class="tag">MS SQL Server</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">ADO.NET</span>
+                  <span class="tag">SQL optimization</span>
+                  <span class="tag">CLR triggers</span>
+                  <span class="tag">SSRS</span>
+                  <span class="tag">FastReport</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M10 13a5 5 0 0 0 7.1.1l2-2a5 5 0 0 0-7.1-7.1l-1.2 1.2"/>
+                      <path d="M14 11a5 5 0 0 0-7.1-.1l-2 2A5 5 0 0 0 12 20l1.2-1.2"/>
+                    </svg>
+                  </span>
+                  <h3>Integrations</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">REST API</span>
+                  <span class="tag">Diadoc API</span>
+                  <span class="tag">SBIS</span>
+                  <span class="tag">Kofax Total Agility</span>
+                  <span class="tag">SAP / ABAP</span>
+                  <span class="tag">1C</span>
+                  <span class="tag">Oktell</span>
+                  <span class="tag">Dynamics NAV / CRM</span>
+                  <span class="tag">DMS</span>
+                  <span class="tag">Avaya POM</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="m12 2 9 5-9 5-9-5 9-5Z"/>
+                      <path d="m3 12 9 5 9-5M3 17l9 5 9-5"/>
+                    </svg>
+                  </span>
+                  <h3>Infrastructure and DevOps</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">Docker</span>
+                  <span class="tag tag-core">Kubernetes</span>
+                  <span class="tag">GitLab CI/CD</span>
+                  <span class="tag">ELK / OpenSearch</span>
+                  <span class="tag">Prometheus</span>
+                  <span class="tag">Keycloak</span>
+                  <span class="tag">VMware</span>
+                  <span class="tag">WiX Toolset</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </span>
+                  <h3>Architecture and quality</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag tag-core">Microservices</span>
+                  <span class="tag tag-core">RabbitMQ / MassTransit</span>
+                  <span class="tag">MediatR</span>
+                  <span class="tag">NUnit</span>
+                  <span class="tag">High-load systems</span>
+                  <span class="tag">Scrum</span>
+                  <span class="tag">Requirements and documentation</span>
+                  <span class="tag">Mentoring</span>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-card-head">
+                  <span class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="m12 3-1.9 5.1L5 10l5.1 1.9L12 17l1.9-5.1L19 10l-5.1-1.9L12 3Z"/>
+                      <path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>
+                    </svg>
+                  </span>
+                  <h3>Tools and AI</h3>
+                </div>
+                <div class="tag-list">
+                  <span class="tag">Git</span>
+                  <span class="tag">TFS</span>
+                  <span class="tag">Bitbucket</span>
+                  <span class="tag">Jira</span>
+                  <span class="tag">OTRS</span>
+                  <span class="tag">Confluence / Wiki</span>
+                  <span class="tag tag-core">Claude</span>
+                  <span class="tag tag-core">DeepSeek API</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-grid shell">
+          <header class="section-head">
+            <p class="section-num">03</p>
+            <h2 id="experience-title">Experience</h2>
+            <p>Key roles, projects and areas of ownership.</p>
+          </header>
+
+          <div class="section-body">
+            <div class="timeline">
+              <article class="job job-current">
+                <div class="job-top">
+                  <div>
+                    <div class="job-overline">
+                      <span class="job-badge">Current</span>
+                      <span class="job-period">02.2021 — Present</span>
+                    </div>
+                    <h3>.NET Developer</h3>
+                    <p class="job-company">SIBUR, Group of Companies</p>
+                  </div>
+                  <span class="job-duration">5+ years</span>
+                </div>
+
+                <p class="job-project">
+                  <span class="project-label">Project</span>
+                  <strong>MPSH 2.0 — multi-provider bus</strong>
+                </p>
+                <p class="job-summary">
+                  Integration of inbound and outbound electronic document flow between EDI providers and the ERP systems of the SIBUR Group.
+                </p>
+
+                <ul class="job-list">
+                  <li>Developing microservices on C#/.NET 6–11: integration scenarios, APIs and EDI data processing.</li>
+                  <li>Working on document exchange between EDI providers (Diadoc, SBIS, Kofax) and SAP, 1C and KIS.</li>
+                  <li>Using EF Core with PostgreSQL (code-first), MongoDB, RabbitMQ (MassTransit), MediatR, Keycloak, ELK/OpenSearch and Prometheus.</li>
+                  <li>Writing unit tests with NUnit and working in a containerised environment: Docker, Kubernetes, GitLab CI/CD.</li>
+                  <li>Using Claude and DeepSeek API as AI-assisted development tools.</li>
+                </ul>
+
+                <div class="job-tags" aria-label="Key stack">
+                  <span class="chip">C#</span>
+                  <span class="chip">.NET 6–11</span>
+                  <span class="chip">EF Core</span>
+                  <span class="chip">PostgreSQL</span>
+                  <span class="chip">RabbitMQ</span>
+                  <span class="chip">MassTransit</span>
+                  <span class="chip">MediatR</span>
+                  <span class="chip">MongoDB</span>
+                  <span class="chip">OpenSearch</span>
+                  <span class="chip">Prometheus</span>
+                  <span class="chip">NUnit</span>
+                  <span class="chip">Keycloak</span>
+                  <span class="chip">Docker</span>
+                  <span class="chip">Kubernetes</span>
+                  <span class="chip">GitLab CI/CD</span>
+                </div>
+              </article>
+
+              <article class="job">
+                <div class="job-top">
+                  <div>
+                    <div class="job-overline">
+                      <span class="job-period">09.2019 — 02.2021</span>
+                    </div>
+                    <h3>Sr. Software Engineer</h3>
+                    <p class="job-company">Kofax</p>
+                  </div>
+                  <span class="job-duration">1 year 6 months</span>
+                </div>
+
+                <div class="project-block">
+                  <h4>Process Director by Kofax</h4>
+                  <ul class="job-list">
+                    <li>Developed SAP/ABAP components and the ReadSoft Invoices plugin in VB.NET (COM).</li>
+                    <li>Built analytics based on Process Director / Kofax Insight using C# and MS SQL.</li>
+                    <li>Worked with TFS.</li>
+                  </ul>
+                </div>
+
+                <div class="project-block">
+                  <h4>Kofax AP Agility</h4>
+                  <ul class="job-list">
+                    <li>Developed for the Kofax Total Agility BPM platform.</li>
+                    <li>Prepared technical and business requirements in English and worked with a commercial off-the-shelf product.</li>
+                    <li>Used WiX Toolset and VMware; worked in an international team on a project for Alfa-Bank (Russia).</li>
+                  </ul>
+                </div>
+
+                <div class="job-tags" aria-label="Key stack">
+                  <span class="chip">SAP / ABAP</span>
+                  <span class="chip">VB.NET</span>
+                  <span class="chip">COM</span>
+                  <span class="chip">C#</span>
+                  <span class="chip">MS SQL</span>
+                  <span class="chip">Kofax Total Agility</span>
+                  <span class="chip">Kofax Insight</span>
+                  <span class="chip">WiX Toolset</span>
+                  <span class="chip">VMware</span>
+                  <span class="chip">TFS</span>
+                </div>
+              </article>
+
+              <article class="job">
+                <div class="job-top">
+                  <div>
+                    <div class="job-overline">
+                      <span class="job-period">02.2017 — 09.2019</span>
+                    </div>
+                    <h3>Lead Developer</h3>
+                    <p class="job-company">Web applications, APIs and integrations · distributed Scrum team</p>
+                  </div>
+                  <span class="job-duration">2 years 8 months</span>
+                </div>
+
+                <ul class="job-list job-list-spaced">
+                  <li>Developed web applications and APIs with ASP.NET Core Web API, ASP.NET MVC and ASP.NET Web Forms.</li>
+                  <li>Built a WCF service for Avaya POM telephony integration with 24/7 availability.</li>
+                  <li>Developed SPAs with React/Redux, WPF clients and SQL Server Reporting Services (SSRS) reports.</li>
+                  <li>Optimized SQL queries and worked with high-load systems.</li>
+                </ul>
+
+                <div class="job-tags" aria-label="Key stack">
+                  <span class="chip">ASP.NET Core Web API</span>
+                  <span class="chip">ASP.NET MVC</span>
+                  <span class="chip">Web Forms</span>
+                  <span class="chip">WCF</span>
+                  <span class="chip">WPF</span>
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">React</span>
+                  <span class="chip">Redux</span>
+                  <span class="chip">MS SQL</span>
+                  <span class="chip">SSRS</span>
+                  <span class="chip">Avaya POM</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="early">
+              <div class="early-head">
+                <h3>Additional experience</h3>
+                <p>Internal systems, DMS and early enterprise work.</p>
+              </div>
+
+              <div class="early-grid">
+                <article class="early-card">
+                  <div class="early-meta">
+                    <span class="job-period">03.2014 — Present</span>
+                    <h3>AO EuroSib-Auto-UK</h3>
+                    <p class="early-role">Internal .NET systems, DMS and integrations</p>
+                  </div>
+                  <div class="early-body">
+                    <ul class="job-list">
+                      <li>Developed and rolled out proprietary .NET software for 60 users: WinForms, Windows Service, ADO.NET.</li>
+                      <li>Optimized SQL queries and used CLR triggers, FastReport and SSRS.</li>
+                      <li>Implemented a DMS: gathered requirements, provided hot-line support, trained users and wrote documentation.</li>
+                      <li>Integrated the DMS with 1C, Oktell and Microsoft Dynamics NAV; built .NET automation utilities.</li>
+                      <li>Worked with Jira, OTRS, Bitbucket, TFS and documentation in Confluence/Wiki.</li>
+                    </ul>
+                    <div class="job-tags" aria-label="Key stack">
+                      <span class="chip">.NET</span>
+                      <span class="chip">WinForms</span>
+                      <span class="chip">Windows Service</span>
+                      <span class="chip">ADO.NET</span>
+                      <span class="chip">MS SQL</span>
+                      <span class="chip">DMS</span>
+                      <span class="chip">1C</span>
+                      <span class="chip">Oktell</span>
+                      <span class="chip">Dynamics NAV</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="early-card">
+                  <div class="early-meta">
+                    <span class="job-period">03.2013 — 02.2014</span>
+                    <h3>ZAO EuroSib Lakhta</h3>
+                    <p class="early-role">Developer</p>
+                  </div>
+                  <div class="early-body">
+                    <ul class="job-list">
+                      <li>Worked with MS SQL, Microsoft Dynamics NAV and Microsoft Dynamics CRM.</li>
+                      <li>Developed new .NET applications and enhanced existing ones.</li>
+                      <li>Maintained an existing Java project.</li>
+                    </ul>
+                    <div class="job-tags" aria-label="Key stack">
+                      <span class="chip">MS SQL</span>
+                      <span class="chip">Dynamics NAV</span>
+                      <span class="chip">Dynamics CRM</span>
+                      <span class="chip">.NET</span>
+                      <span class="chip">Java</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="mentoring" id="learning" aria-labelledby="learning-title">
+      <div class="mentoring-grid shell">
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            04 / Learning
+          </p>
+          <h2 id="learning-title">
+            Knowledge<br>
+            stays in<br>
+            <span>the team.</span>
+          </h2>
+        </div>
+
+        <div class="mentoring-copy">
+          <p>
+            Since 2014, I have been creating courses and teaching students and employees. Courses include .NET Junior, .NET + JavaScript Fullstack and SAP/ABAP. I also write technical requirements, instructions and documentation for teams.
+          </p>
+
+          <ul class="course-list" aria-label="Courses">
+            <li>
+              <span>.NET Junior</span>
+              <span class="course-meta">students</span>
+            </li>
+            <li>
+              <span>.NET + JavaScript Fullstack</span>
+              <span class="course-meta">employees of EuroSib-Auto-UK</span>
+            </li>
+            <li>
+              <span>SAP / ABAP</span>
+              <span class="course-meta">Kofax employees</span>
+            </li>
+          </ul>
+
+          <div class="mentoring-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+            </svg>
+            <p>Technical and business requirements in English, instructions, Confluence and Wiki.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-grid shell">
+        <div class="footer-intro">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            05 / Contact
+          </p>
+          <h2>Get in touch<span>.</span></h2>
+          <p class="footer-location">Saint Petersburg, Russia</p>
+        </div>
+
+        <div class="footer-links">
+          <a class="footer-link" href="https://github.com/B3RR" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small>GitHub</small>
+              <strong>@B3RR</strong>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </a>
+          <a class="footer-link" href="https://github.com/B3RR/b3rr.github.io" target="_blank" rel="noopener noreferrer">
+            <span>
+              <small>Source code</small>
+              <strong>b3rr.github.io</strong>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </a>
+          <a class="footer-link" href="assets/oleg-goncharov-cv-en.pdf" download>
+            <span>
+              <small>Resume</small>
+              <strong>Download PDF</strong>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <path d="m7 10 5 5 5-5M12 15V3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom shell">
+        <span>© 2026 Oleg Goncharov</span>
+        <span>Updated in December 2026</span>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
